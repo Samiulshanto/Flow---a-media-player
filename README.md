@@ -222,8 +222,8 @@ Either way you can **Play now** or **Add to queue**. The top right of the phone 
 This is how you get Flow~ on **Linux or macOS** (only Windows is published), or make your own Windows copy. You need **Python 3.10+**. Nothing else is installed by hand: the build script installs PyInstaller, Pillow, PySide6 and NumPy for you.
 
 ```bash
-git clone https://github.com/YOUR_USER/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/Samiulshanto/Flow---a-media-player.git
+cd Flow---a-media-player
 python build.py
 ```
 
