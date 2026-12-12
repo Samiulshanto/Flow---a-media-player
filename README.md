@@ -34,7 +34,7 @@ Video, music and streams · instant search · phone remote · two moods
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USER/YOUR_REPO/releases/latest">
+<a href="https://github.com/Samiulshanto/Flow---a-media-player/releases/tag/Flow">
   <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20for%20Windows-Flow~%20Setup-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=111111" alt="Download Flow~ for Windows" height="64">
 </a>
 
