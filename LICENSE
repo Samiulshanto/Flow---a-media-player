@@ -1,0 +1,120 @@
+FLOW~ PERSONAL USE LICENSE  (source-available, free for personal use only)
+
+Copyright (c) 2026 Md Samiul Hasan Shanto. All rights reserved.
+
+The source code of Flow~ (the "Software") is public so that anyone can read,
+learn from, build and tweak it. It is NOT open source in the OSI sense: you may
+use it for yourself, but you may not sell it or make money from it. By using,
+copying or modifying the Software you accept these terms.
+
+1. WHAT YOU MAY DO (personal, non-commercial use)
+   a) Download, install and run the Software, free of charge, on any number of
+      devices you own or control.
+   b) Read the source code, study it, build it yourself, and modify it for your
+      own personal use.
+   c) Fork the repository on GitHub and send improvements back to the author
+      (pull requests or issues).
+   d) Share the original, unmodified release files (installer, portable
+      package, AppImage, source archive) with other people, free of charge,
+      as long as this licence and all notices stay with them.
+   e) Use the Software at school, at home or in non-profit learning, as long as
+      nobody pays for the Software itself or for access to it.
+
+2. WHAT YOU MAY NOT DO
+   a) Sell, resell, rent, lease, license or sublicense the Software or any part
+      of it, modified or not, for money or any other compensation.
+   b) Use the Software or its code in a commercial product, a paid service, a
+      paid app or store listing, an app with ads or tracking, or in any way
+      that earns money, directly or indirectly (this includes using it in the
+      course of paid business work).
+   c) Publish or distribute modified versions or derivative works (public
+      forks that are released as a product, re-uploads, "re-skins", repacks).
+      Modified copies are for your own personal use only. Contributing a change
+      back to the author is welcome and is allowed.
+   d) Bundle the Software with other software, installers, adware or "download
+      managers", or charge for downloading, hosting or support of it.
+   e) Remove or change this licence, the copyright notices or the author's
+      name, or claim the Software or its logo and name as your own work.
+   f) Use the name "Flow~", the logo or the icon for a different product, or in
+      a way that suggests your version is the official one.
+
+3. COMMERCIAL USE
+   If you want to use Flow~ commercially, ask the author first. Permission must
+   be given in writing; without it, section 2 applies.
+
+4. CONTRIBUTIONS
+   If you send code, translations or artwork to the author, you confirm that
+   you have the right to do so and you give the author a free, perpetual,
+   worldwide licence to use, change and publish it as part of Flow~, including
+   under different terms in the future. You keep your own copyright.
+
+5. THIRD-PARTY COMPONENTS
+   Flow~ includes components that keep their own licences (listed at the end of
+   this file). Nothing in this licence restricts your rights under them.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. YOU USE IT AT YOUR OWN RISK.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+8. TERMINATION
+   Your rights end automatically if you break these terms. Then you must stop
+   using the Software and delete your copies. Sections 5-8 stay in force.
+
+9. YOUR LEGAL RIGHTS
+   Nothing here limits rights that the law gives you and that cannot be waived
+   by contract.
+
+
+==============================================================================
+THIRD-PARTY NOTICES
+==============================================================================
+
+Flow~ itself is covered by the licence above. It includes the following components, which
+keep their own licences. Nothing in the licence above restricts your rights under
+them.
+
+Qt 6 and Qt for Python (PySide6)
+  Copyright (C) The Qt Company Ltd. and other contributors.
+  Used under the GNU Lesser General Public License v3 (LGPLv3).
+  Qt and PySide6 are shipped as separate, unmodified shared libraries (DLL /
+  .so / .dylib files) next to the application, so you may replace them with
+  your own build of the same Qt version.
+  Licence text:  https://www.gnu.org/licenses/lgpl-3.0.html
+  Source code:   https://download.qt.io/  and  https://code.qt.io/cgit/pyside/pyside-setup.git
+  Qt licensing:  https://www.qt.io/licensing/
+
+FFmpeg (used through the Qt Multimedia FFmpeg backend)
+  Copyright (c) the FFmpeg developers.
+  Used under the GNU Lesser General Public License v2.1 or later (LGPL).
+  Shipped as unmodified shared libraries.
+  Licence text:  https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+  Source code:   https://ffmpeg.org/download.html
+
+Python
+  Copyright (c) Python Software Foundation.
+  Used under the Python Software Foundation License.
+  https://docs.python.org/3/license.html
+
+PyInstaller (used to build the application bundle)
+  Copyright (c) PyInstaller Development Team.
+  GPLv2 with the bootloader exception, which allows use in any application,
+  including proprietary ones.
+  https://pyinstaller.org/en/stable/license.html
+
+NumPy
+  Copyright (c) NumPy Developers. BSD 3-Clause licence.
+  https://numpy.org/doc/stable/license.html
+
+JetBrains Mono (font)
+  Copyright 2020 The JetBrains Mono Project Authors.
+  Used under the SIL Open Font License 1.1. The licence text is installed in
+  the "fonts" folder (OFL.txt).
+  https://github.com/JetBrains/JetBrainsMono
+
+Pillow (build time only, not shipped)
+  Used to prepare icon sizes while building the installer.
